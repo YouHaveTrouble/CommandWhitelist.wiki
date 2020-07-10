@@ -14,4 +14,4 @@ Use permission plugin to give yourself 'commandwhitelist.commands.<name_from_con
 
 `I can still see and can use bungeecord commands!`
 
-Sadly, bungeecord commands are injected way before player hits your spigot server, therefore bungee commands cannot be filtered by this lpugin as of now.
+Sadly, bungeecord commands are injected way before player hits your spigot server, therefore bungee commands cannot be filtered by this plugin as of now.
