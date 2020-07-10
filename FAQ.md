@@ -11,3 +11,7 @@ You can either use permission plugin to deny _commandwhitelist.commands.default_
 `I can't use any commands I added to custom whitelist in config!`
 
 Use permission plugin to give yourself 'commandwhitelist.commands.<name_from_config>'
+
+`I can still see and can use bungeecord commands!`
+
+Sadly, bungeecord commands are injected way before player hits your spigot server, therefore bungee commands cannot be filtered by this lpugin as of now.
