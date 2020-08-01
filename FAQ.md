@@ -19,3 +19,7 @@ To block bungeecord commands you need to put this plugin on bungeecord server an
 `Some commands I put in whitelist still display command denied message!`
 
 If this happens, the plugin doesn't register the aliases correctly. Use bukkits commands.yml instead of built-in plugin aliases.
+
+`Players can't use bungeecord commands, but can still see them in tab completer!`
+
+To block bungee tab completions you need to run [Waterfall](https://papermc.io/downloads#Waterfall) or one of its forks (ex. [FlameCord](https://www.mc-market.org/resources/13492/)). This is caused by completely dumb way bungeecord itself handles tab completion.
