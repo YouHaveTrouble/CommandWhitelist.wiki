@@ -23,3 +23,7 @@ If this happens, the plugin doesn't register the aliases correctly. Use bukkits 
 `Players can't use bungeecord commands, but can still see them in tab completer!`
 
 To block bungee tab completions you need to run [Waterfall](https://papermc.io/downloads#Waterfall) or one of its forks (ex. [FlameCord](https://www.mc-market.org/resources/13492/)). This is caused by completely dumb way bungeecord itself handles tab completion.
+
+`Players can still tab-complete commands in legacy mode (1.8 - 1.12)`
+
+Get [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
