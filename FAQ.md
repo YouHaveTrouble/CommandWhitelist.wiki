@@ -27,3 +27,7 @@ To block bungee tab completions you need to run [Waterfall](https://papermc.io/d
 `Players can still tab-complete commands in legacy mode (1.8 - 1.12)`
 
 Get [ProtocolLib](https://www.spigotmc.org/resources/protocollib.1997/).
+
+`I used command/reloaded bungee config to add/remove bungee command but the current players don't have their command lists refreshed`
+
+There is currently nothing I can do about that, player just needs to switch servers/relog to get new bungee command list.
