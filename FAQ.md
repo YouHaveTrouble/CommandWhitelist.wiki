@@ -6,7 +6,7 @@ Autocompleter will only display commands that are registered on the server. Make
 
 `I don't want any tab completion!`
 
-You can either use permission plugin to deny _commandwhitelist.commands.default_ or remove all items from the default list and change the default line to 'default: []'
+You can remove all items from the default list and change the line to 'default: []'
 
 `I can't use any commands I added to custom whitelist in config!`
 
