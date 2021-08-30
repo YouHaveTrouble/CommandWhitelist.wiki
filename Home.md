@@ -1,6 +1,6 @@
 ## CommandWhitelist
 
-#WARNING - OUTDATED
+# WARNING - OUTDATED
 ## Wiki is outdated and will be updated soon to reflect 2.0 changes
 
 This is a simple plugin that lets you control what commands players can use. And it's managed by simple permissions!
