@@ -31,4 +31,5 @@ Protocol hacks are not supported. The reason for that is they often ignore the e
 There is currently nothing I can do about that, player just needs to switch servers/relog to get new proxy command list.
 
 `Some subcommands are not affected by the blocker!`
+
 https://github.com/YouHaveTrouble/CommandWhitelist/issues/10
