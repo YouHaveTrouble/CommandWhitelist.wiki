@@ -1,4 +1,3 @@
-## Permissions
 
 `commandwhitelist.bypass` - completely bypass the whitelist and be able to use all commands and see all tab completions
 
