@@ -8,6 +8,14 @@ Default group is automatically applied to all players, so all the commands on th
 
 You can add unlimited amount of whitelists by adding sections in config under "groups" line, just like an example already present in default config.
 
+## Installation
+
+If you want to block proxy commands, put the plugin on the proxy.
+
+If you want to block backend comands, put the plugin on the backend server.
+
+Plugin only blocks commands from the server it's on.
+
 ## Usage
 
 Commands in the plugin are grouped, so you can mix and match which commands a player can use. Default group will be applied to everyone automatically.
