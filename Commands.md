@@ -3,7 +3,7 @@ Each platform has its own command to avoid confusion when using then alongside e
 ## Bukkit
 `cw`
 
-## Bungee
+## Waterfall
 `bcw`
 
 ## Velocity
