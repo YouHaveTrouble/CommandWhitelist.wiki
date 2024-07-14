@@ -1,3 +1,6 @@
+> [!CAUTION]
+> Before asking for support please check [current known issues](https://github.com/YouHaveTrouble/CommandWhitelist/issues)
+
 ### I added a command to the whitelist, but it's not displaying in tab completer!
 
 Autocompleter will only display commands that are registered on the server. Make sure the command you added exists.
