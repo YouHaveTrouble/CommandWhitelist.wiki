@@ -11,7 +11,7 @@ You can remove all items from the default list and change the line to `default: 
 
 ### I can't use any commands I added to custom whitelist in config!
 
-Use permission plugin to give yourself 'commandwhitelist.group.<name_from_config>'
+Use permission plugin to give yourself `commandwhitelist.group.<name_from_config>`
 
 ### I can still see and can use proxy commands!
 
